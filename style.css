@@ -1,0 +1,102 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #001d3d; /* لون الخلفية الأساسي */
+  color: #fff;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #003566;
+  border-radius: 15px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.container .result {
+  background-color: #000814;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 2.5rem;
+  text-align: right;
+  margin-bottom: 20px;
+  min-height: 60px;
+  user-select: none;
+  overflow-wrap: break-word;
+}
+
+.container .btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.container .btns button {
+  background-color: #ffc300;
+  border: none;
+  border-radius: 10px;
+  padding: 20px 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #001d3d;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  box-shadow: 0 4px 8px rgba(255, 195, 0, 0.5);
+}
+button:hover {
+  background-color: #ffd60a;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+.container .btns button.actions {
+  background-color: #00cfd1;
+  color: #fff;
+}
+
+.container .btns button.actions:hover {
+  background-color: #00e3e5;
+  transform: scale(1.05);
+}
+
+
+/* زر = */
+.container .btns button.actions:last-child {
+  background-color: #ff5733;
+  color: #fff;
+}
+
+.container .btns button.actions:last-child:hover {
+  background-color: #ff6b4d;
+}
+@media (max-width: 400px) {
+  .container {
+    width: 90vw;
+    padding: 15px;
+  }
+
+  .container .result {
+    font-size: 2rem;
+    padding: 15px;
+  }
+
+  button {
+    padding: 15px 0;
+    font-size: 1.3rem;
+  }
+}
